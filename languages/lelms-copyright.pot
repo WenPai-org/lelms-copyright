@@ -1,0 +1,133 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeLMS Copyright\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-03-08 04:47+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.7.2\n"
+"X-Domain: lelms-copyright"
+
+#. Description of the plugin
+msgid "Adds watermark with username and prevents unauthorized screenshots"
+msgstr ""
+
+#: lelms-copyright.php:146
+msgid "Block printing of the page to protect your content."
+msgstr ""
+
+#: lelms-copyright.php:131
+msgid "Choose the color of the watermark text."
+msgstr ""
+
+#: lelms-copyright.php:53
+msgid "Copyright"
+msgstr ""
+
+#: lelms-copyright.php:75
+msgid ""
+"Customize the watermark appearance and protection settings to secure your "
+"content."
+msgstr ""
+
+#: lelms-copyright.php:121
+msgid "Define the font size of the watermark text in pixels."
+msgstr ""
+
+#: lelms-copyright.php:151
+msgid "Disable copying of text and right-click menus outside of form fields."
+msgstr ""
+
+#: lelms-copyright.php:149
+msgid "Enable Copy Protection"
+msgstr ""
+
+#: lelms-copyright.php:139
+msgid "Enable DevTools Protection"
+msgstr ""
+
+#: lelms-copyright.php:144
+msgid "Enable Print Protection"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://lelms.com"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://wenpai.org/plugins/lelms-copyright"
+msgstr ""
+
+#. Name of the plugin
+msgid "LeLMS Copyright"
+msgstr ""
+
+#: lelms-copyright.php:52 lelms-copyright.php:207
+msgid "LeLMS Copyright Settings"
+msgstr ""
+
+#. Author of the plugin
+msgid "LeLMS.com"
+msgstr ""
+
+#: lelms-copyright.php:141
+msgid ""
+"Prevent users from opening browser developer tools (e.g., F12 or "
+"Ctrl+Shift+I)."
+msgstr ""
+
+#: lelms-copyright.php:212
+msgid "Save Changes"
+msgstr ""
+
+#: lelms-copyright.php:126
+msgid "Set the distance between each watermark in pixels."
+msgstr ""
+
+#: lelms-copyright.php:136
+msgid ""
+"Set the rotation angle of the watermark text in degrees (e.g., -45 for "
+"diagonal)."
+msgstr ""
+
+#: lelms-copyright.php:116
+msgid ""
+"Set the transparency of the watermark (0 = fully transparent, 1 = fully "
+"opaque)."
+msgstr ""
+
+#: lelms-copyright.php:228
+msgid "This action is disabled on this site."
+msgstr ""
+
+#: lelms-copyright.php:134
+msgid "Watermark Angle"
+msgstr ""
+
+#: lelms-copyright.php:129
+msgid "Watermark Color"
+msgstr ""
+
+#: lelms-copyright.php:113
+msgid "Watermark Opacity"
+msgstr ""
+
+#: lelms-copyright.php:65
+msgid "Watermark Settings"
+msgstr ""
+
+#: lelms-copyright.php:119
+msgid "Watermark Size (px)"
+msgstr ""
+
+#: lelms-copyright.php:124
+msgid "Watermark Spacing (px)"
+msgstr ""
