@@ -1,5 +1,5 @@
 #lelms-watermark {
-    position: fixed; 
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
@@ -15,8 +15,8 @@
 }
 
 /* Allow form elements to interact */
-input, textarea, select, button, 
-[contenteditable="true"], 
+input, textarea, select, button,
+[contenteditable="true"],
 a, button {
     pointer-events: auto !important;
     user-select: auto !important;
@@ -26,11 +26,11 @@ a, button {
     #lelms-watermark {
         display: none !important;
     }
-    
+
     body * {
         display: none !important;
     }
-    
+
     body:after {
         content: "Printing is disabled";
         display: block !important;

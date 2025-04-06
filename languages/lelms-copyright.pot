@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: LeLMS Copyright\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-08 04:47+0000\n"
+"POT-Creation-Date: 2025-04-06 13:13+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -20,42 +20,154 @@ msgstr ""
 msgid "Adds watermark with username and prevents unauthorized screenshots"
 msgstr ""
 
-#: lelms-copyright.php:146
+#: lelms-copyright.php:395
+msgid "Advanced"
+msgstr ""
+
+#: lelms-copyright.php:85
+msgid "Advanced Settings"
+msgstr ""
+
+#: lelms-copyright.php:513
+msgid "An error occurred while resetting settings."
+msgstr ""
+
+#: lelms-copyright.php:247
+msgid "Apply only protection features (no watermark) to non-logged-in users."
+msgstr ""
+
+#: lelms-copyright.php:496
+msgid "Are you sure you want to reset all settings to defaults?"
+msgstr ""
+
+#: lelms-copyright.php:232
 msgid "Block printing of the page to protect your content."
 msgstr ""
 
-#: lelms-copyright.php:131
+#: lelms-copyright.php:206
 msgid "Choose the color of the watermark text."
 msgstr ""
 
-#: lelms-copyright.php:53
+#: lelms-copyright.php:216
+msgid ""
+"Choose the type of watermark to display for logged-in users (overridden by "
+"custom watermark if enabled)."
+msgstr ""
+
+#: lelms-copyright.php:101
+msgid ""
+"Configure advanced options to exclude specific post types or user roles from "
+"watermark and protection."
+msgstr ""
+
+#: lelms-copyright.php:66
 msgid "Copyright"
 msgstr ""
 
-#: lelms-copyright.php:75
+#: lelms-copyright.php:260
+msgid "Custom Watermark Text"
+msgstr ""
+
+#: lelms-copyright.php:415
+msgid "Custom Watermark: Enable and set a custom text."
+msgstr ""
+
+#: lelms-copyright.php:95
 msgid ""
 "Customize the watermark appearance and protection settings to secure your "
 "content."
 msgstr ""
 
-#: lelms-copyright.php:121
+#: lelms-copyright.php:196
 msgid "Define the font size of the watermark text in pixels."
 msgstr ""
 
-#: lelms-copyright.php:151
+#: lelms-copyright.php:237
 msgid "Disable copying of text and right-click menus outside of form fields."
 msgstr ""
 
-#: lelms-copyright.php:149
+#: lelms-copyright.php:252
+msgid ""
+"Display the custom watermark text (defined below) for non-logged-in users."
+msgstr ""
+
+#: lelms-copyright.php:389
+msgid "Document"
+msgstr ""
+
+#: lelms-copyright.php:220
+msgid "Email"
+msgstr ""
+
+#: lelms-copyright.php:235
 msgid "Enable Copy Protection"
 msgstr ""
 
-#: lelms-copyright.php:139
+#: lelms-copyright.php:255
+msgid "Enable Custom Watermark"
+msgstr ""
+
+#: lelms-copyright.php:225
 msgid "Enable DevTools Protection"
 msgstr ""
 
-#: lelms-copyright.php:144
+#: lelms-copyright.php:240
+msgid "Enable for Guests"
+msgstr ""
+
+#: lelms-copyright.php:230
 msgid "Enable Print Protection"
+msgstr ""
+
+#: lelms-copyright.php:242
+msgid ""
+"Enable protection features for non-logged-in users. Additional options will "
+"appear when checked."
+msgstr ""
+
+#: lelms-copyright.php:245
+msgid "Enable Protection Only for Guests"
+msgstr ""
+
+#: lelms-copyright.php:262
+msgid ""
+"Enter custom watermark text (applies if \"Enable Custom Watermark\" or "
+"\"Show Custom Watermark for Guests\" is checked). If empty, \"Custom "
+"Watermark\" will be used."
+msgstr ""
+
+#: lelms-copyright.php:285
+msgid "Excluded Post Types"
+msgstr ""
+
+#: lelms-copyright.php:291
+msgid "Excluded User Roles"
+msgstr ""
+
+#: lelms-copyright.php:509
+msgid "Failed to reset settings."
+msgstr ""
+
+#: lelms-copyright.php:417
+msgid "For support, visit"
+msgstr ""
+
+#: lelms-copyright.php:331
+msgid "Guest (Not Logged In)"
+msgstr ""
+
+#: lelms-copyright.php:414
+msgid ""
+"Guest Mode: Enable protection and/or custom watermark for non-logged-in "
+"users."
+msgstr ""
+
+#: lelms-copyright.php:396
+msgid "Help"
+msgstr ""
+
+#: lelms-copyright.php:409
+msgid "How to Use LeLMS Copyright"
 msgstr ""
 
 #. Author URI of the plugin
@@ -70,7 +182,7 @@ msgstr ""
 msgid "LeLMS Copyright"
 msgstr ""
 
-#: lelms-copyright.php:52 lelms-copyright.php:207
+#: lelms-copyright.php:65
 msgid "LeLMS Copyright Settings"
 msgstr ""
 
@@ -78,56 +190,126 @@ msgstr ""
 msgid "LeLMS.com"
 msgstr ""
 
-#: lelms-copyright.php:141
+#: lelms-copyright.php:219
+msgid "Nickname"
+msgstr ""
+
+#: lelms-copyright.php:227
 msgid ""
 "Prevent users from opening browser developer tools (e.g., F12 or "
 "Ctrl+Shift+I)."
 msgstr ""
 
-#: lelms-copyright.php:212
+#: lelms-copyright.php:413
+msgid ""
+"Protection Features: Enable options to block DevTools, printing, and copying."
+msgstr ""
+
+#: lelms-copyright.php:421
+msgid "Reset to Defaults"
+msgstr ""
+
+#: lelms-copyright.php:420
 msgid "Save Changes"
 msgstr ""
 
-#: lelms-copyright.php:126
+#: lelms-copyright.php:287
+msgid "Select post types where watermark and protection should not apply."
+msgstr ""
+
+#: lelms-copyright.php:293
+msgid "Select user roles exempt from watermark and protection."
+msgstr ""
+
+#: lelms-copyright.php:201
 msgid "Set the distance between each watermark in pixels."
 msgstr ""
 
-#: lelms-copyright.php:136
+#: lelms-copyright.php:211
 msgid ""
 "Set the rotation angle of the watermark text in degrees (e.g., -45 for "
 "diagonal)."
 msgstr ""
 
-#: lelms-copyright.php:116
+#: lelms-copyright.php:191
 msgid ""
 "Set the transparency of the watermark (0 = fully transparent, 1 = fully "
 "opaque)."
 msgstr ""
 
-#: lelms-copyright.php:228
+#: lelms-copyright.php:394
+msgid "Settings"
+msgstr ""
+
+#: lelms-copyright.php:506
+msgid ""
+"Settings have been reset to defaults. Please refresh the page to see the "
+"changes."
+msgstr ""
+
+#: lelms-copyright.php:250
+msgid "Show Custom Watermark for Guests"
+msgstr ""
+
+#: lelms-copyright.php:390
+msgid "Support"
+msgstr ""
+
+#: lelms-copyright.php:576
 msgid "This action is disabled on this site."
 msgstr ""
 
-#: lelms-copyright.php:134
+#: lelms-copyright.php:410
+msgid ""
+"This plugin adds a watermark and protection features to your WordPress site. "
+"Here’s how to configure it:"
+msgstr ""
+
+#: lelms-copyright.php:221
+msgid "Timestamp"
+msgstr ""
+
+#: lelms-copyright.php:257
+msgid "Use a custom watermark text instead of the selected watermark type."
+msgstr ""
+
+#: lelms-copyright.php:218
+msgid "Username"
+msgstr ""
+
+#: lelms-copyright.php:388
+#, php-format
+msgid "Version: %s"
+msgstr ""
+
+#: lelms-copyright.php:209
 msgid "Watermark Angle"
 msgstr ""
 
-#: lelms-copyright.php:129
+#: lelms-copyright.php:204
 msgid "Watermark Color"
 msgstr ""
 
-#: lelms-copyright.php:113
+#: lelms-copyright.php:188
 msgid "Watermark Opacity"
 msgstr ""
 
-#: lelms-copyright.php:65
+#: lelms-copyright.php:78
 msgid "Watermark Settings"
 msgstr ""
 
-#: lelms-copyright.php:119
+#: lelms-copyright.php:412
+msgid "Watermark Settings: Adjust opacity, size, spacing, color, and angle."
+msgstr ""
+
+#: lelms-copyright.php:194
 msgid "Watermark Size (px)"
 msgstr ""
 
-#: lelms-copyright.php:124
+#: lelms-copyright.php:199
 msgid "Watermark Spacing (px)"
+msgstr ""
+
+#: lelms-copyright.php:214
+msgid "Watermark Type"
 msgstr ""
