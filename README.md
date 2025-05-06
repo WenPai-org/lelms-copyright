@@ -4,4 +4,4 @@ LeLMS Copyright 为内容创作者和平台运营者提供了一款 「小而美
 ![image](https://github.com/user-attachments/assets/eca18aeb-1028-4fd0-84e7-f49d8c1c9a7f)
 
 ### 下载地址：https://wenpai.org/plugins/lelms-copyright
-### 备用地址：https://dl1.weixiaoduo.com/2025/03/lelms-copyright-1.1.1.zip
+### 备用地址：[https://dl1.weixiaoduo.com/2025/03/lelms-copyright-1.1.1.zip](https://dl1.weixiaoduo.com/2025/05/lelms-copyright_1.1.9.zip)
