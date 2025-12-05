@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: LeLMS Copyright\n"
-"POT-Creation-Date: 2025-04-06 21:57+0800\n"
-"PO-Revision-Date: 2025-04-06 21:58+0800\n"
+"POT-Creation-Date: 2025-04-11 08:47+0800\n"
+"PO-Revision-Date: 2025-04-11 08:48+0800\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: zh_CN\n"
@@ -19,171 +19,175 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#: lelms-copyright.php:65
+#: lelms-copyright.php:72
 msgid "LeLMS Copyright Settings"
 msgstr "LeLMS 版权设置"
 
-#: lelms-copyright.php:66
+#: lelms-copyright.php:73
 msgid "Copyright"
 msgstr "版权"
 
-#: lelms-copyright.php:78 lelms-copyright.php:394
+#: lelms-copyright.php:89 lelms-copyright.php:403
 msgid "Watermark Settings"
 msgstr "水印设置"
 
-#: lelms-copyright.php:85 lelms-copyright.php:395
+#: lelms-copyright.php:96 lelms-copyright.php:404
 msgid "Advanced Settings"
 msgstr "高级设置"
 
-#: lelms-copyright.php:95
+#: lelms-copyright.php:105
 msgid ""
 "Customize the watermark appearance and protection settings to secure your "
 "content."
 msgstr "自定义水印外观和保护设置以保护您的内容。"
 
-#: lelms-copyright.php:101
+#: lelms-copyright.php:109
 msgid ""
 "Configure advanced options to exclude specific post types or user roles from "
 "watermark and protection."
 msgstr "配置高级选项以从水印和保护中排除特定的文章类型或用户角色。"
 
-#: lelms-copyright.php:188
+#: lelms-copyright.php:198
 msgid "Watermark Opacity"
 msgstr "水印不透明度"
 
-#: lelms-copyright.php:191
+#: lelms-copyright.php:201
 msgid ""
 "Set the transparency of the watermark (0 = fully transparent, 1 = fully "
 "opaque)."
 msgstr "设置水印的透明度（0 = 完全透明，1 = 完全不透明）。"
 
-#: lelms-copyright.php:194
+#: lelms-copyright.php:204
 msgid "Watermark Size (px)"
 msgstr "水印尺寸 (px)"
 
-#: lelms-copyright.php:196
+#: lelms-copyright.php:206
 msgid "Define the font size of the watermark text in pixels."
 msgstr "以像素为单位定义水印文本的字体大小。"
 
-#: lelms-copyright.php:199
+#: lelms-copyright.php:209
 msgid "Watermark Spacing (px)"
 msgstr "水印间距 (px)"
 
-#: lelms-copyright.php:201
+#: lelms-copyright.php:211
 msgid "Set the distance between each watermark in pixels."
 msgstr "设置每个水印之间的距离（以像素为单位）。"
 
-#: lelms-copyright.php:204
+#: lelms-copyright.php:214
 msgid "Watermark Color"
 msgstr "水印颜色"
 
-#: lelms-copyright.php:206
+#: lelms-copyright.php:216
 msgid "Choose the color of the watermark text."
 msgstr "选择水印文本的颜色。"
 
-#: lelms-copyright.php:209
+#: lelms-copyright.php:219
 msgid "Watermark Angle"
 msgstr "水印角度"
 
-#: lelms-copyright.php:211
+#: lelms-copyright.php:221
 msgid ""
 "Set the rotation angle of the watermark text in degrees (e.g., -45 for "
 "diagonal)."
 msgstr "以度为单位设置水印文本的旋转角度（例如，对角线为 -45）。"
 
-#: lelms-copyright.php:214
+#: lelms-copyright.php:224
 msgid "Watermark Type"
 msgstr "水印类型"
 
-#: lelms-copyright.php:216
+#: lelms-copyright.php:226
 msgid ""
 "Choose the type of watermark to display for logged-in users (overridden by "
 "custom watermark if enabled)."
 msgstr ""
 "选择向登录用户显示的水印类型（如果勾选启用自定义水印，此设置将被覆盖）。"
 
-#: lelms-copyright.php:218
+#: lelms-copyright.php:228
+msgid "No Watermark"
+msgstr "无水印"
+
+#: lelms-copyright.php:229
 msgid "Username"
 msgstr "用户名"
 
-#: lelms-copyright.php:219
+#: lelms-copyright.php:230
 msgid "Nickname"
 msgstr "昵称"
 
-#: lelms-copyright.php:220
+#: lelms-copyright.php:231
 msgid "Email"
 msgstr "邮箱"
 
-#: lelms-copyright.php:221
+#: lelms-copyright.php:232
 msgid "Timestamp"
 msgstr "时间戳"
 
-#: lelms-copyright.php:225
+#: lelms-copyright.php:236
 msgid "Enable DevTools Protection"
 msgstr "启用 DevTools 保护"
 
-#: lelms-copyright.php:227
+#: lelms-copyright.php:238
 msgid ""
 "Prevent users from opening browser developer tools (e.g., F12 or "
 "Ctrl+Shift+I)."
 msgstr "阻止用户打开浏览器开发人员工具（例如 F12 或 Ctrl+Shift+I）。"
 
-#: lelms-copyright.php:230
+#: lelms-copyright.php:241
 msgid "Enable Print Protection"
 msgstr "启用打印保护"
 
-#: lelms-copyright.php:232
+#: lelms-copyright.php:243
 msgid "Block printing of the page to protect your content."
 msgstr "阻止打印页面以保护您的内容。"
 
-#: lelms-copyright.php:235
+#: lelms-copyright.php:246
 msgid "Enable Copy Protection"
 msgstr "启用复制保护"
 
-#: lelms-copyright.php:237
+#: lelms-copyright.php:248
 msgid "Disable copying of text and right-click menus outside of form fields."
 msgstr "禁用表单字段外的文本和右键菜单的复制。"
 
-#: lelms-copyright.php:240
+#: lelms-copyright.php:251
 msgid "Enable Guest Mode"
 msgstr "启用访客模式"
 
-#: lelms-copyright.php:242
+#: lelms-copyright.php:253
 msgid ""
 "Enable protection features for non-logged-in users. Additional options will "
 "appear when checked."
 msgstr "为未登录用户启用保护功能。选中后将显示附加选项。"
 
-#: lelms-copyright.php:245
+#: lelms-copyright.php:256
 msgid "Enable Protection Only for Guests"
 msgstr "为访客仅启用保护"
 
-#: lelms-copyright.php:247
+#: lelms-copyright.php:258
 msgid "Apply only protection features (no watermark) to non-logged-in users."
 msgstr "仅对未登录用户应用保护功能（无水印）。"
 
-#: lelms-copyright.php:250
+#: lelms-copyright.php:261
 msgid "Show Custom Watermark for Guests"
 msgstr "为访客显示自定义水印"
 
-#: lelms-copyright.php:252
+#: lelms-copyright.php:263
 msgid ""
 "Display the custom watermark text (defined below) for non-logged-in users."
 msgstr "为未登录的用户显示自定义水印文本（定义如下）。"
 
-#: lelms-copyright.php:255
+#: lelms-copyright.php:266
 msgid "Enable Custom Watermark"
 msgstr "启用自定义水印"
 
-#: lelms-copyright.php:257
+#: lelms-copyright.php:268
 msgid "Use a custom watermark text instead of the selected watermark type."
 msgstr "使用自定义水印文本代替选定的水印类型。"
 
-#: lelms-copyright.php:260
+#: lelms-copyright.php:271
 msgid "Custom Watermark Text"
 msgstr "自定义水印文本"
 
-#: lelms-copyright.php:262
+#: lelms-copyright.php:273
 msgid ""
 "Enter custom watermark text (applies if \"Enable Custom Watermark\" or "
 "\"Show Custom Watermark for Guests\" is checked). If empty, \"LeLMS "
@@ -192,99 +196,99 @@ msgstr ""
 "输入自定义水印文本（如果勾选了“启用自定义水印”或“为访客显示自定义水印”，则适"
 "用）。留空，则将使用“LeLMS Copyright”。"
 
-#: lelms-copyright.php:285
+#: lelms-copyright.php:296
 msgid "Excluded Post Types"
 msgstr "排除的文章类型"
 
-#: lelms-copyright.php:287
+#: lelms-copyright.php:298
 msgid "Select post types where watermark and protection should not apply."
 msgstr "选择不适合使用水印和保护的文章类型。"
 
-#: lelms-copyright.php:291
+#: lelms-copyright.php:302
 msgid "Excluded User Roles"
 msgstr "排除的用户角色"
 
-#: lelms-copyright.php:293
+#: lelms-copyright.php:304
 msgid "Select user roles exempt from watermark and protection."
 msgstr "选择不受水印和保护的用户角色。"
 
-#: lelms-copyright.php:331
+#: lelms-copyright.php:342
 msgid "Guest (Not Logged In)"
 msgstr "访客（未登录）"
 
-#: lelms-copyright.php:388
+#: lelms-copyright.php:397
 #, php-format
 msgid "Version: %s"
 msgstr "版本：%s"
 
-#: lelms-copyright.php:389
+#: lelms-copyright.php:398
 msgid "Document"
 msgstr "文档"
 
-#: lelms-copyright.php:390
+#: lelms-copyright.php:399
 msgid "Support"
 msgstr "支持"
 
-#: lelms-copyright.php:396
+#: lelms-copyright.php:405
 msgid "About"
 msgstr "关于"
 
-#: lelms-copyright.php:409
+#: lelms-copyright.php:418
 msgid "How to Use LeLMS Copyright"
 msgstr "如何使用 LeLMS 版权"
 
-#: lelms-copyright.php:410
+#: lelms-copyright.php:419
 msgid ""
 "This plugin adds a watermark and protection features to your WordPress site. "
-"Here’s how to configure it:"
+"Here's how to configure it:"
 msgstr "此插件可为您的 WordPress 网站添加水印和保护功能。配置方法如下："
 
-#: lelms-copyright.php:412
+#: lelms-copyright.php:421
 msgid "Watermark Settings: Adjust opacity, size, spacing, color, and angle."
 msgstr "水印设置：调整不透明度、大小、间距、颜色和角度。"
 
-#: lelms-copyright.php:413
+#: lelms-copyright.php:422
 msgid ""
 "Protection Features: Enable options to block DevTools, printing, and copying."
 msgstr "保护功能：启用选项以阻止 DevTools、打印和复制。"
 
-#: lelms-copyright.php:414
+#: lelms-copyright.php:423
 msgid ""
 "Guest Mode: Enable protection and/or custom watermark for non-logged-in "
 "users."
 msgstr "访客模式：为未登录的用户启用保护和/或自定义水印。"
 
-#: lelms-copyright.php:415
+#: lelms-copyright.php:424
 msgid "Custom Watermark: Enable and set a custom text."
 msgstr "自定义水印：启用并设置自定义文本。"
 
-#: lelms-copyright.php:419
+#: lelms-copyright.php:429
 msgid "Save Changes"
 msgstr "保存更改"
 
-#: lelms-copyright.php:420
+#: lelms-copyright.php:430
 msgid "Reset to Defaults"
 msgstr "重置为默认"
 
-#: lelms-copyright.php:495
+#: lelms-copyright.php:514
 msgid "Are you sure you want to reset all settings to defaults?"
 msgstr "您确定要将所有设置重置为默认值吗？"
 
-#: lelms-copyright.php:505
+#: lelms-copyright.php:524
 msgid ""
 "Settings have been reset to defaults. Please refresh the page to see the "
 "changes."
 msgstr "设置已重置为默认值。请刷新页面以查看更改。"
 
-#: lelms-copyright.php:508
+#: lelms-copyright.php:527
 msgid "Failed to reset settings."
 msgstr "无法重置设置。"
 
-#: lelms-copyright.php:512
+#: lelms-copyright.php:531
 msgid "An error occurred while resetting settings."
 msgstr "重置设置时发生错误。"
 
-#: lelms-copyright.php:573
+#: lelms-copyright.php:594
 msgid "This action is disabled on this site."
 msgstr "此操作在此站点上已被禁用。"
 
@@ -307,15 +311,3 @@ msgstr "乐尔达思"
 #. Author URI of the plugin/theme
 msgid "https://lelms.com"
 msgstr "https://lelms.com"
-
-#~ msgid "Advanced"
-#~ msgstr "高级"
-
-#~ msgid "For support, visit"
-#~ msgstr "如需支持，请访问"
-
-#~ msgid "Help"
-#~ msgstr "帮助"
-
-#~ msgid "Settings"
-#~ msgstr "设置"

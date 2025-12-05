@@ -3,7 +3,7 @@
  * Plugin Name: LeLMS Copyright
  * Plugin URI: https://wenpai.org/plugins/lelms-copyright
  * Description: Adds watermark with username and prevents unauthorized screenshots
- * Version: 1.1.8
+ * Version: 1.1.9
  * Author: LeLMS.com
  * Author URI: https://lelms.com
  * License: GPL v2 or later
@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('LELMS_COPYRIGHT_VERSION', '1.1.8');
+define('LELMS_COPYRIGHT_VERSION', '1.1.9');
 define('LELMS_COPYRIGHT_DIR_URL', plugin_dir_url(__FILE__));
 define('LELMS_COPYRIGHT_DIR_PATH', plugin_dir_path(__FILE__));
 define('LELMS_COPYRIGHT_BASENAME', plugin_basename(__FILE__));
